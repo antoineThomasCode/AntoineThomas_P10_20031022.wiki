@@ -4,7 +4,7 @@ Bienvenue dans la documentation de l'application de soutien scolaire **Learn@Hom
 
 ## Sommaire :
  1. [Présentation de l'application](https://github.com/antoineThomasCode/AntoineThomas_P10_20031022/wiki/1-.-Pr%C3%A9sentation-de-l'application)
- [![more info button](https://github.com/antoineThomasCode/AntoineThomas_P10_20031022/blob/main/images/aller-a-pres.jpg)](https://github.com/antoineThomasCode/AntoineThomas_P10_20031022/wiki/1-.-Pr%C3%A9sentation-de-l'application)
+
  2. Page d'accueil
 ![alt-text](https://github.com/antoineThomasCode/AntoineThomas_P10_20031022/blob/main/images/Login-Learn%40Home.jpg)
 
