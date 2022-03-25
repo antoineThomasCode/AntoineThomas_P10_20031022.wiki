@@ -1,6 +1,6 @@
-Welcome to the Learn@Home wiki!
+#Welcome to the Learn@Home wiki!
 
-Bienvenue dans la documentation de l'application de soutien scolaire **Learn@Home**
+##Bienvenue dans la documentation de l'application de soutien scolaire Learn@Home
 
 ## Sommaire :
  1. [Présentation de l'application](https://github.com/antoineThomasCode/AntoineThomas_P10_20031022/wiki/1-.-Pr%C3%A9sentation-de-l'application)
